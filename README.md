@@ -28,6 +28,14 @@ The addon targets interface version 16001. On other client versions, you may nee
 | `/ltc reset` | Show the clock and move it back to the top center |
 | `/ltc` | List the commands |
 
+## Development
+
+The unit tests run outside the game with Lua 5.1 or LuaJIT. From the addon folder:
+
+```
+lua tests/run.lua
+```
+
 ## License
 
 [MIT](LICENSE)
