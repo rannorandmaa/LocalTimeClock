@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Local Time Clock
+## Notes: Displays your computer's local time.
+## Author: LocalTimeClock
+## Version: 1.0.0
+## SavedVariables: LocalTimeClockDB
+
+LocalTimeClock.lua
